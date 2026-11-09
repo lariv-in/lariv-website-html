@@ -619,6 +619,10 @@ p {
 	margin: 0;
 }
 
+.demo-card .card-action {
+	margin-top: 1.5rem;
+}
+
 .demo-points {
 	margin: 1.25rem 0 0;
 	padding: 0;

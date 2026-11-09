@@ -592,6 +592,123 @@ p {
 	box-shadow: 0 0 15px rgba(234, 179, 8, 0.3);
 }
 
+.demos-grid,
+.gjs-row.demos-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 2rem;
+	align-items: stretch;
+}
+
+.demo-card {
+	display: flex;
+	flex-direction: column;
+}
+
+.demo-kicker {
+	display: block;
+	margin-bottom: 0.4rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--text-dark);
+}
+
+.demo-card .gjs-feature-card-desc {
+	margin: 0;
+}
+
+.demo-points {
+	margin: 1.25rem 0 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 0.55rem;
+}
+
+.demo-points li {
+	position: relative;
+	padding-left: 1.15rem;
+	font-size: 0.95rem;
+	line-height: 1.5;
+	color: var(--text-dark);
+}
+
+.demo-points li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.55em;
+	width: 0.4rem;
+	height: 0.4rem;
+	border-radius: 999px;
+	background: currentColor;
+}
+
+.demo-card-school {
+	border-color: rgba(79, 70, 229, 0.28);
+}
+
+.demo-card-school .card-icon,
+.demo-card-school .demo-kicker,
+.demo-card-school .demo-points li {
+	color: #4f46e5;
+}
+
+.demo-card-school .card-icon {
+	background: rgba(79, 70, 229, 0.1);
+	border-color: rgba(79, 70, 229, 0.22);
+}
+
+.demo-card-school .gjs-feature-card-title {
+	color: #4338ca;
+}
+
+.demo-card-school:hover {
+	border-color: rgba(79, 70, 229, 0.5);
+	box-shadow: 0 12px 30px rgba(79, 70, 229, 0.08);
+}
+
+.demo-card-school:hover .card-icon {
+	background: linear-gradient(135deg, #6366f1, #4f46e5);
+	color: #fff;
+	border-color: transparent;
+	box-shadow: 0 0 15px rgba(79, 70, 229, 0.25);
+}
+
+.demo-card-manufacturing {
+	border-color: rgba(180, 83, 9, 0.32);
+}
+
+.demo-card-manufacturing .card-icon,
+.demo-card-manufacturing .demo-kicker,
+.demo-card-manufacturing .demo-points li {
+	color: #c2410c;
+}
+
+.demo-card-manufacturing .card-icon {
+	background: rgba(234, 88, 12, 0.1);
+	border-color: rgba(180, 83, 9, 0.24);
+}
+
+.demo-card-manufacturing .gjs-feature-card-title {
+	color: #9a3412;
+}
+
+.demo-card-manufacturing:hover {
+	border-color: rgba(180, 83, 9, 0.55);
+	box-shadow: 0 12px 30px rgba(180, 83, 9, 0.1);
+}
+
+.demo-card-manufacturing:hover .card-icon {
+	background: linear-gradient(135deg, #f97316, #c2410c);
+	color: #fff;
+	border-color: transparent;
+	box-shadow: 0 0 15px rgba(234, 88, 12, 0.28);
+}
+
 .gjs-plugin-catalog-layout {
 	display: grid;
 	grid-template-columns: minmax(14rem, 20rem) minmax(0, 1fr);
@@ -1846,7 +1963,9 @@ footer.site-footer {
 	.pillars-grid,
 	.gjs-row.pillars-grid,
 	.why-choose-grid,
-	.gjs-row.why-choose-grid {
+	.gjs-row.why-choose-grid,
+	.demos-grid,
+	.gjs-row.demos-grid {
 		grid-template-columns: 1fr;
 		max-width: 550px;
 		margin: 0 auto;

@@ -1,5 +1,5 @@
 {{- $slug_value := slug -}}
-{{- $blogs := query_where "blogs" "slug = ?" $slug_value -}}
+{{- $blogs := query_where "blog.blogs" "slug = ?" $slug_value -}}
 {{- $blog := first $blogs -}}
 <!DOCTYPE html>
 <html lang="en">
@@ -40,7 +40,7 @@
 				Back to all articles
 			</a>
 			<h1 class="article-title">
-				{{- $tags := m2m_list "blogs" "p_blog_tags" "blog_tags" $blog.id }}
+				{{- $tags := m2m_list "blog.blogs" "blog.p_blog_tags" "blog.blog_tags" $blog.id }}
 				{{- if $tags }}
 				<div class="article-tags">
 					{{- range $tag := $tags }}
@@ -54,7 +54,7 @@
 				<div class="meta-author-group">
 					<div class="author-info">
 						<span class="author-name">
-							{{- $author := m2o "blogs" "users" $blog.id }}
+							{{- $author := m2o "blog.blogs" "users.users" $blog.id }}
 							{{- if $author }}
 							{{- if $author.name }}{{ $author.name }}{{ else }}{{ $author.email }}{{ end }}
 							{{- else }}

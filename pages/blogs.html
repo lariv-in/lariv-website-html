@@ -24,7 +24,7 @@
 
 	<section class="gjs-section section" data-gjs-type="p_website.section" data-section-bg="base">
 		<div class="gjs-section-inner container">
-			{{- $blogs := query "blogs" 20 0 }}
+			{{- $blogs := query "blog.blogs" 20 0 }}
 			{{- if $blogs }}
 			<div class="blog-grid" id="blog-posts-grid">
 				{{- range $blog := $blogs }}
@@ -40,7 +40,7 @@
 						<div class="blog-excerpt">
 							{{- if $blog.description }}{{ $blog.description }}{{ else }}{{ $blog.content }}{{ end }}
 						</div>
-						{{- $tags := m2m_list "blogs" "p_blog_tags" "blog_tags" $blog.id }}
+						{{- $tags := m2m_list "blog.blogs" "blog.p_blog_tags" "blog.blog_tags" $blog.id }}
 						{{- if $tags }}
 						<div class="blog-tags">
 							{{- range $tag := $tags }}
@@ -51,7 +51,7 @@
 					</div>
 					<div class="blog-card-footer">
 						<span style="font-size: 0.85rem; color: var(--text-dark); font-weight: 500;">
-							{{- $author := m2o "blogs" "users" $blog.id }}
+							{{- $author := m2o "blog.blogs" "users.users" $blog.id }}
 							{{- if $author }}
 							{{- if $author.name }}{{ $author.name }}{{ else }}{{ $author.email }}{{ end }}
 							{{- else }}

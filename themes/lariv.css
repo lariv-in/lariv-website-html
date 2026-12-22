@@ -595,7 +595,7 @@ p {
 .demos-grid,
 .gjs-row.demos-grid {
 	display: grid;
-	grid-template-columns: repeat(2, 1fr);
+	grid-template-columns: repeat(3, 1fr);
 	gap: 2rem;
 	align-items: stretch;
 }
@@ -711,6 +711,37 @@ p {
 	color: #fff;
 	border-color: transparent;
 	box-shadow: 0 0 15px rgba(234, 88, 12, 0.28);
+}
+
+.demo-card-accounting {
+	border-color: rgba(22, 163, 74, 0.28);
+}
+
+.demo-card-accounting .card-icon,
+.demo-card-accounting .demo-kicker,
+.demo-card-accounting .demo-points li {
+	color: #16a34a;
+}
+
+.demo-card-accounting .card-icon {
+	background: rgba(22, 163, 74, 0.1);
+	border-color: rgba(22, 163, 74, 0.22);
+}
+
+.demo-card-accounting .gjs-feature-card-title {
+	color: #15803d;
+}
+
+.demo-card-accounting:hover {
+	border-color: rgba(22, 163, 74, 0.5);
+	box-shadow: 0 12px 30px rgba(22, 163, 74, 0.08);
+}
+
+.demo-card-accounting:hover .card-icon {
+	background: linear-gradient(135deg, #16a34a, #0d9488);
+	color: #fff;
+	border-color: transparent;
+	box-shadow: 0 0 15px rgba(22, 163, 74, 0.25);
 }
 
 .gjs-plugin-catalog-layout {

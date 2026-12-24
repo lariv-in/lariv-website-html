@@ -23,9 +23,10 @@
 					<div class="hero-actions">
 						<a href="/pricing" class="gjs-button btn btn-primary" data-gjs-type="p_website.button">Host with
 							Us</a>
-						<a href="https://docs.rs/lariv-rs/latest/lariv_rs/docs/quickstart/"
-							class="gjs-button btn btn-secondary" data-gjs-type="p_website.button">Host Yourself</a>
-						<a href="https://github.com/lariv-in/lariv-rs" class="gjs-button btn btn-secondary"
+						<a href="https://pkg.go.dev/github.com/lariv-in/lariv"
+							class="gjs-button btn btn-secondary" data-gjs-type="p_website.button" target="_blank"
+							rel="noopener">Host Yourself</a>
+						<a href="https://github.com/lariv-in/lariv" class="gjs-button btn btn-secondary"
 							data-gjs-type="p_website.button" target="_blank" rel="noopener">GitHub</a>
 					</div>
 				</div>
@@ -86,8 +87,9 @@
 						</svg></div>
 					<h3 class="gjs-feature-card-title">Best Performance</h3>
 					<div class="why-choose-card-body">
-						<p class="gjs-feature-card-desc">Up to 1000x the throughput of other ERPs, with 1000x lower
-							latency. A compiled Rust kernel serves each business operation in under a millisecond.</p>
+						<p class="gjs-feature-card-desc">Up to 300x the throughput of other ERPs, with sub-millisecond
+							CRUD latency under light load. A compiled Go kernel serves tens of thousands of requests per
+							second.</p>
 					</div>
 					<div class="card-action"><a href="#performance" class="gjs-button btn btn-secondary"
 							data-gjs-type="p_website.button">View benchmarks</a></div>
@@ -245,78 +247,78 @@
 			</div>
 			<h3 class="docs-kicker">Core Framework Guides</h3>
 			<div class="gjs-row docs-grid">
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/docs/quickstart/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
 						<h4>Quickstart Guide</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Get up and running with a single-binary Lariv server in under 5 minutes.</p>
+					<p>Get up and running with a Go-based Lariv server and modular plugins.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/core" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
-						<h4>Architecture Overview</h4><span class="doc-arrow">↗</span>
+						<h4>Core Runtime &amp; Phases</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Learn how the kernel bootloader, database ORM, and central registry interact.</p>
+					<p>Learn how the <code>core.App</code> bus, plugin dependencies, and Provide → Register → Run phases work.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/docs/patch/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/http_server" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
-						<h4>Patch Keys &amp; Overrides</h4><span class="doc-arrow">↗</span>
+						<h4>HTTP Server &amp; Fragments</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Dynamically patch routes, views, and schemas without altering core plugin code.</p>
+					<p>Mount routes, register named HTML fragments, and serve partial and navigation views.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/docs/layers/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/pgdb" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
-						<h4>Transactional Views</h4><span class="doc-arrow">↗</span>
+						<h4>Database &amp; Lucene Search</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Understand automatic database transaction management and safety guarantees.</p>
+					<p>PostgreSQL pooling via <code>pgx</code>, typed SQL queries, and Lucene search compilation.</p>
 				</a>
 			</div>
 			<h3 class="docs-kicker" style="margin-top: 3rem;">Bundled Plugin Docs</h3>
 			<div class="gjs-row docs-grid">
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/plugins/users/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/users" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
 						<h4>Users</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>User authentication, sessions, role management, and profile models.</p>
+					<p>User management, scrypt passwords, HS512 JWT sessions, roles, and route allowlists.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/plugins/website/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/website" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
 						<h4>Website</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Dynamic page rendering, URL routing rules, and HTML template pipelines.</p>
+					<p>Database-backed routing with <code>RouteCache</code>, HTML templates, directory routes, and GrapesJS.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/plugins/filesystem/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/filesystem" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
 						<h4>Filesystem</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Unified file uploads, media storage drivers, and asset management.</p>
+					<p>Virtual filesystem on PostgreSQL <code>ltree</code>, local or GCS blob storage, and Unix-style permissions.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/plugins/dashboard/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/dashboard" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
 						<h4>Dashboard</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Admin control panel, system metrics, and operational dashboards.</p>
+					<p>Post-login launchpad, role-filtered app tile grid, and topbar navigation.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/plugins/llm_assistant/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/llm_assistant" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
 						<h4>LLM Assistant</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>AI assistant integrations, chat completions, and prompt workflows.</p>
+					<p>Gemini-backed WebSocket chat, tool registry, skills, compaction, and token usage tracking.</p>
 				</a>
-				<a href="https://docs.rs/lariv-rs/latest/lariv_rs/plugins/otp/" target="_blank" rel="noopener"
+				<a href="https://pkg.go.dev/github.com/lariv-in/lariv/plugins/otp" target="_blank" rel="noopener"
 					class="card doc-card">
 					<div class="doc-card-head">
 						<h4>OTP</h4><span class="doc-arrow">↗</span>
 					</div>
-					<p>Two-factor authentication, timed OTP generation, and verification.</p>
+					<p>SMS (MSG91) and email (SMTP) one-time password login and password reset.</p>
 				</a>
 			</div>
 		</div>
@@ -329,12 +331,12 @@
 				<p class="gjs-cta-text lead">Start composing your next enterprise system with Lariv. Completely open and
 					fully extensible.</p>
 				<div class="cta-actions">
-					<a href="https://docs.rs/lariv-rs/latest/lariv_rs/docs/quickstart/"
+					<a href="https://pkg.go.dev/github.com/lariv-in/lariv"
 						class="gjs-button btn btn-primary" data-gjs-type="p_website.button" target="_blank"
 						rel="noopener">Quickstart Guide</a>
 					<a href="/pricing" class="gjs-button btn btn-secondary" data-gjs-type="p_website.button">Host with
 						Us</a>
-					<a href="https://github.com/lariv-in/lariv-rs" class="gjs-button btn btn-secondary"
+					<a href="https://github.com/lariv-in/lariv" class="gjs-button btn btn-secondary"
 						data-gjs-type="p_website.button" target="_blank" rel="noopener">View on GitHub</a>
 				</div>
 			</div>

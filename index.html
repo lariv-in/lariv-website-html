@@ -7,10 +7,27 @@
 	<title>Lariv — One Open Platform to Replace Every SaaS</title>
 	<meta name="description"
 		content="Replace third-party SaaS subscriptions under a single deployment. Lariv is a completely open, modular enterprise platform for self-hosted or fully managed business applications.">
+	<link rel="stylesheet" href="/themes/lariv.css">
 </head>
 
 <body>
-	{{ template "website/header.html" . }}
+	<nav class="gjs-navbar site-header" data-gjs-type="p_website.navbar" data-variant="kds" data-logo-alt="Lariv Logo" data-logo-src="/static/logo.svg" data-nav-links='[{"title":"Home","path":"/"},{"title":"Pricing","path":"/pricing"},{"title":"Blog","path":"/blogs"}]'>
+		<div class="container nav-container">
+			<a class="gjs-navbar-brand brand logo" href="/">
+				<img data-gjs-type="p_website.navbar-logo" class="gjs-navbar-logo brand-logo" src="/static/logo.svg" alt="Lariv Logo">
+			</a>
+			<button type="button" class="gjs-navbar-menu-btn mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+				<span class="hamburger-bar"></span>
+				<span class="hamburger-bar"></span>
+				<span class="hamburger-bar"></span>
+			</button>
+			<ul class="gjs-navbar-links gjs-navbar-desktop nav-menu">
+				<li><a class="nav-link" href="/">Home</a></li>
+				<li><a class="nav-link" href="/pricing">Pricing</a></li>
+				<li><a class="nav-link" href="/blogs">Blog</a></li>
+			</ul>
+		</div>
+	</nav>
 
 	<section class="gjs-hero hero" data-gjs-type="p_website.hero" data-show-media="true" data-show-button="false">
 		<div class="gjs-hero-inner hero-inner" data-gjs-type="p_website.hero-inner">
@@ -33,6 +50,48 @@
 				<div class="gjs-hero-media hero-media hero-visual" aria-hidden="true"
 					data-gjs-type="p_website.hero-media">
 					<img src="/static/main-artwork.svg" alt="Lariv Main Artwork">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="logos" class="gjs-section section logos-section" data-gjs-type="p_website.section"
+		data-section-bg="base-200">
+		<div class="gjs-section-inner container">
+			<div class="gjs-section-header section-header" data-gjs-type="p_website.section-header" data-align="center"
+				data-header-style="default">
+				<h2 class="gjs-section-header-title">Logos</h2>
+			</div>
+			<div class="logos-grid">
+				<div class="logo-card">
+					<img src="/static/aavira.png" alt="Aavira Horizon" loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/ats-india.png" alt="ATS Conveyors India Pvt. Ltd." loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/belding-logo.png" alt="Belding" loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/epps.png" alt="Ezrapurav Parking Systems" loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/indiana.png" alt="Indiana Conveyors Pvt Ltd" loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/Metafin_Belding.png" alt="Metafin Technology Pvt. Ltd." loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/moving.jpg" alt="Moving Solutions" loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/rrparkon_logo.jpg" alt="RR Parkon" loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/secowarwick-logo.svg" alt="Seco/Warwick" loading="lazy">
+				</div>
+				<div class="logo-card">
+					<img src="/static/wipro-pari-new-logo.png" alt="Wipro PARI" loading="lazy">
 				</div>
 			</div>
 		</div>
@@ -324,6 +383,40 @@
 		</div>
 	</section>
 
+	<section id="team" class="gjs-section section team-section" data-gjs-type="p_website.section"
+		data-section-bg="base-200">
+		<div class="gjs-section-inner container">
+			<div class="gjs-section-header section-header" data-gjs-type="p_website.section-header" data-align="center"
+				data-header-style="default">
+				<span class="badge">Our Team</span>
+				<h2 class="gjs-section-header-title">Meet the Team</h2>
+			</div>
+			<div class="gjs-row team-grid" data-gjs-type="p_website.row-3">
+				<article class="gjs-feature-card card team-card" data-gjs-type="p_website.feature-card">
+					<div class="team-photo-wrap">
+						<img class="team-photo" src="/static/Raj%20Tagore.png" alt="Raj Tagore" loading="lazy">
+					</div>
+					<h3 class="team-name">Raj Tagore</h3>
+					<p class="team-role">Director</p>
+				</article>
+				<article class="gjs-feature-card card team-card" data-gjs-type="p_website.feature-card">
+					<div class="team-photo-wrap">
+						<img class="team-photo" src="/static/Shiva.jpg" alt="Shiva Kumar" loading="lazy">
+					</div>
+					<h3 class="team-name">Shiva Kumar</h3>
+					<p class="team-role">CEO</p>
+				</article>
+				<article class="gjs-feature-card card team-card" data-gjs-type="p_website.feature-card">
+					<div class="team-photo-wrap">
+						<img class="team-photo" src="/static/rutik.jpeg" alt="Rutik Isaee" loading="lazy">
+					</div>
+					<h3 class="team-name">Rutik Isaee</h3>
+					<p class="team-role">SPM Head</p>
+				</article>
+			</div>
+		</div>
+	</section>
+
 	<section class="gjs-cta section" data-gjs-type="p_website.cta" data-show-button="false">
 		<div class="container">
 			<div class="gjs-cta-box cta-box cta-banner">
@@ -342,7 +435,54 @@
 			</div>
 		</div>
 	</section>
-	{{ template "website/footer.html" . }}
+
+	<footer class="site-footer">
+		<div class="container">
+			<div class="footer-grid">
+				<div class="footer-brand">
+					<a href="/" class="logo">
+						<img src="/static/logo.svg" alt="Lariv Logo" style="height: 2.2rem;">
+						<span>lariv.in</span>
+					</a>
+					<p>One open framework and platform to replace every SaaS tool under a single deployment—self-hosted or fully managed.</p>
+				</div>
+				<div class="footer-column">
+					<h4>Resources</h4>
+					<ul class="footer-links">
+						<li><a href="https://pkg.go.dev/github.com/lariv-in/lariv" target="_blank" rel="noopener">Quickstart Guide</a></li>
+						<li><a href="/#learn-more">Documentation &amp; Guides</a></li>
+						<li><a href="https://github.com/lariv-in/lariv" target="_blank" rel="noopener">GitHub Repository</a></li>
+						<li><a href="/privacy-policy">Privacy Policy</a></li>
+					</ul>
+				</div>
+				<div class="footer-column">
+					<h4>Platform</h4>
+					<ul class="footer-links">
+						<li><a href="/pricing">Price Comparison</a></li>
+						<li><a href="/#performance">Performance Benchmarks</a></li>
+						<li><a href="/#learn-more">Docs &amp; Plugins</a></li>
+						<li><a href="/privacy-policy#account-deletion">Account Deletion</a></li>
+					</ul>
+				</div>
+				<div class="footer-column">
+					<h4>Contact Us</h4>
+					<ul class="footer-links">
+						<li>3rd Floor, Unit no. 4, Inspire, Main Road, G Block BKC, Bandra Kurla Complex, Mumbai, Maharashtra</li>
+						<li><a href="tel:+919004345953">90043 45953</a></li>
+						<li><a href="mailto:support@lariv.in">support@lariv.in</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<p>&copy; 2026. All rights reserved by lariv-in.</p>
+				<div class="social-links">
+					<a href="https://github.com/lariv-in/lariv" class="social-link" target="_blank" rel="noopener">GitHub</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="/themes/lariv.js"></script>
 </body>
 
 </html>
